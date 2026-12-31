@@ -1,37 +1,151 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!doctype html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Ai Homes</title>
 
     <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- Google Material Symbols (Icons) -->
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
 
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <header class="site_header">
-        <div class="container header-inner">
-            <a href="#" class="logo">
-                <span class="material-symbols-outlined">apartment</span>
-                <span class="logo_text"><strong>Ai</strong>Homes</span>
-            </a>
-
-            <nav class="navbar">
-                <ul class="nav_links">
-                    <li><a href="#">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#homes">Homes</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-        </div>
+      <nav class="navbar">
+        <a href="#" class="logo">
+          <span class="material-symbols-outlined">apartment</span>
+          <span class="logo_text"><strong>Ai</strong>Homes</span>
+        </a>
+        <ul class="nav_menu">
+          <li class="nav_item"><a href="#" class="nav_link">Ana səhifə</a></li>
+          <li class="nav_item"><a href="#homes" class="nav_link">Evlər</a></li>
+          <li class="nav_item">
+            <a href="#about" class="nav_link">Haqqımızda</a>
+          </li>
+          <li class="nav_item">
+            <a href="#contact" class="nav_link">Əlaqə</a>
+          </li>
+        </ul>
+        <a href="#add" class="add_item">Elan +</a>
+      </nav>
     </header>
-</body>
+
+    <main class="site_main">
+      <section class="hero">
+        <img src="assets/images/hero.jpg" alt="" class="hero_img" />
+
+        <div class="hero_content">
+          <h1 class="hero_text">Arzuladığınız evi tapın</h1>
+          <p class="hero_desc">Bakıda və regionlarda etibarlı elanlar</p>
+
+          <form class="search_form">
+            <select name="city" id="city" aria-label="Şəhər">
+              <option value="">Şəhər</option>
+              <option value="baku">Bakı</option>
+              <option value="sumgait">Sumqayıt</option>
+              <option value="ganja">Gəncə</option>
+            </select>
+
+            <select name="type" id="type" aria-label="Ev tipi">
+              <option value="">Ev tipi</option>
+              <option value="apartment">Bina</option>
+              <option value="house">Həyət</option>
+              <option value="commercial">Obyekt</option>
+            </select>
+
+            <select name="price" id="price" aria-label="Qiymət">
+              <option value="">Qiymət</option>
+              <option value="50000-100000">50 000-100 000</option>
+              <option value="100000-150000">100 000-150 000</option>
+              <option value="150000+">150 000+</option>
+            </select>
+
+            <select name="rooms" id="rooms" aria-label="Otaq sayı">
+              <option value="">Otaq sayı</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+            </select>
+            <button type="submit" class="search">Axtar</button>
+          </form>
+        </div>
+      </section>
+      <section id="homes">
+        <h2 class="homes_text">Evlər</h2>
+        <div class="cards">
+          <article class="card">
+            <img src="assets/images/home_1.jpg" alt="qonaq otağı" />
+            <div class="card_body">
+              <p class="card_price">75 000 ₼</p>
+              <h3 class="card_title">1 otaqlı mənzil, Yasamal</h3>
+              <p class="card_meta">1 otaq · 48 m² · 3/9 mərtəbə</p>
+              <a href="listing.html" class="card_link">Ətraflı</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/images/home_2.jpg" alt="qonaq otağı" />
+            <div class="card_body">
+              <p class="card_price">98 000 ₼</p>
+              <h3 class="card_title">2 otaqlı mənzil, Xətai</h3>
+              <p class="card_meta">2 otaq · 65 m² · 7/16 mərtəbə</p>
+              <a href="listing.html" class="card_link">Ətraflı</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/images/home_3.jpg" alt="qonaq otağı" />
+            <div class="card_body">
+              <p class="card_price">120 000 ₼</p>
+              <h3 class="card_title">3 otaqlı mənzil, Nəsimi</h3>
+              <p class="card_meta">3 otaq · 95 m² · 5/9 mərtəbə</p>
+              <a href="listing.html" class="card_link">Ətraflı</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/images/home_4.jpg" alt="qonaq otağı" />
+            <div class="card_body">
+              <p class="card_price">165 000 ₼</p>
+              <h3 class="card_title">4 otaqlı mənzil, Nizami</h3>
+              <p class="card_meta">4 otaq · 130 m² · 9/12 mərtəbə</p>
+              <a href="listing.html" class="card_link">Ətraflı</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/images/home_5.jpg" alt="həyət evi" />
+            <div class="card_body">
+              <p class="card_price">140 000 ₼</p>
+              <h3 class="card_title">Həyət evi, Sumqayıt</h3>
+              <p class="card_meta">5 otaq · 180 m² · 2 mərtəbə</p>
+              <a href="listing.html" class="card_link">Ətraflı</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/images/home_6.jpg" alt="bağ evi" />
+            <div class="card_body">
+              <p class="card_price">210 000 ₼</p>
+              <h3 class="card_title">Bağ evi, Mərdəkan</h3>
+              <p class="card_meta">5 otaq · 220 m² · 2 mərtəbə</p>
+              <a href="listing.html" class="card_link">Ətraflı</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+   <footer class="site_footer">
+      <p>© 2026 Ai Homes</p>
+    </footer>
 </html>
