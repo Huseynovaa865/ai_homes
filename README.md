@@ -7,6 +7,7 @@ Ev elanları saytı. Bakıda və regionlarda mənzil, həyət və bağ evlərini
 ## Canlı demo
 
 GitHub Pages-də yayımlandıqdan sonra link bura əlavə olunacaq.
+https://huseynovaa865.github.io/ai_homes/
 
 ## Hazırkı vəziyyət (Mərhələ 1: HTML/CSS)
 
