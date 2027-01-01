@@ -239,7 +239,8 @@ body {
   aspect-ratio: 4 / 3;
   object-fit: cover;
 }
-.card_link {
+.card_link,
+.contact_phone {
   padding: 10px 20px;
   background-color: var(--accent);
   color: var(--bg-card);
@@ -250,7 +251,8 @@ body {
   margin-top: 12px;
   transition: background-color 0.25s ease;
 }
-.card_link:hover {
+.card_link:hover,
+.contact_phone:hover {
   background-color: var(--accent-hover);
 }
 .card_body {
@@ -266,6 +268,84 @@ body {
   margin: 8px 0;
 }
 .card_meta {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+.listing{
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px;
+}
+.listing_layout{
+  display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+.listing_img{
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.listing_features{
+  display: grid;
+  grid-template-columns:repeat(auto-fit, minmax(180px,1fr)) ;
+  gap: 12px;
+}
+.listing_features li {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  border: 1px solid var(--border-light);
+  background-color: var(--bg-card);
+  padding: 12px;
+  border-radius: 9px;
+}
+.listing_price{
+  color: var(--accent);
+  font-size: 36px;
+  font-weight: 700;
+}
+.listing_contact{
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-light);
+  padding: 20px 24px;
+  position: sticky;
+  top: 100px;
+  border-radius: 9px;
+  align-self:start;
+}
+.listing_back{
+  display: inline-block;
+  margin-bottom: 12px;
+  color: var(--text-muted);
+}
+.listing_head{
+  margin: 30px 0px;
+}
+.listing_location{
+  color: var(--text-muted);
+}
+.listing_title {
+  font-size: 30px;
+}
+.listing_section h2 {
+  font-size: 20px;
+  margin: 24px 0 12px;
+}
+.listing_desc{
+  line-height: 1.7;
+}
+.site_footer{
+  text-align: center;
+  padding: 24px;
+  background-color: var(--text-muted);
+  color: var(--bg-card);
+  margin-top: 24px;
+}
+.contact_name{
+  font-weight: 600;
+}
+.contact_role{
   color: var(--text-muted);
   font-size: 14px;
 }
@@ -285,5 +365,11 @@ body {
   }
   .site_header {
     position: static;
+  }
+  .listing_layout{
+    grid-template-columns: 1fr;
+  }
+  .listing{
+    padding: 16px;
   }
 }
